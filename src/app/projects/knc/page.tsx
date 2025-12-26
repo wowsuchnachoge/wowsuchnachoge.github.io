@@ -2,6 +2,12 @@ import AppStoreButtons from "@/components/app_store_buttons";
 import { KNC_AS_URL, KNC_GP_URL } from "@/components/constants";
 import Navbar from "@/components/navbar";
 import ScreenshotGallery from "@/components/screenshot_gallery";
+import { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Knots & Chaos",
+  description: "Not your usual tic-tac-toe",
+};
 
 const knc_images = [
   '/1stScreen.png',
@@ -28,18 +34,13 @@ export default function KNC() {
           {/* Right side */}
           <div>
             <section className="mb-6">
-              <h2 className="text-4xl font-semibold mb-4">Knots & Chaos 🎮</h2>
+              <h2 className="text-4xl font-semibold mb-4">❌ Knots & Chaos ⭕️</h2>
               <p className="text-lg">
-                Classic tic-tac-toe... reimagined as a fast-paced digital battlefield.<br/>
-                Play online, win matches, win XP, and unleash chaos with your friends!<br/><br/>
-
                 Welcome to Knots & Chaos, a reinvented take on the classic Xs and Os — faster, more competitive, and stylishly chaotic enough to distract you from your existential doomscrolling.<br/><br/>
 
-                <b>Play online 1v1 matches, rack up points with every win.</b><br/><br/>
+                This isn't your usual tic-tac-toe... This is a strategy game to have fun, waste time beautifully, and to humble your friends with sharp moves.<br/><br/>
 
-                If you’re going to play tic-tac-toe in 2025, at least make it awesome.<br/><br/>
-
-                This isn’t a game for overthinking. It’s for having fun, wasting time beautifully, and humbling your friends with sharp moves.<br/><br/>
+                <b>Are you in for the challenge?</b><br/><br/>
 
                 <b>Perfect For:</b><br/>
                   - Friendly rivalries with actual consequences<br/>
@@ -47,9 +48,9 @@ export default function KNC() {
                   - Nostalgia with attitude and just enough ego fuel<br/><br/>
 
                 <b>Features:</b><br/>
-                  - Fast-paced online 1v1 matches<br/>
+                  - Local or online 1v1 matches<br/>
                   - Reward system: win matches, earn XP<br/>
-                  - Designed for short sessions and casual mayhem<br/>
+                  - Designed for short sessions and casual games<br/>
                   - No elite rankings. Just fun and flair.<br/>
               </p>
             </section>
