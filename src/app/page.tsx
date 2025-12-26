@@ -10,7 +10,7 @@ export default function Home() {
       <Navbar selectedMenuItem={0} />
       <section className="py-6 md:py-16 bg-gray-200 dark:bg-gray-800 px-6">
         <div className="max-w-7xl mx-auto text-center">
-          <h2 className="text-4xl md:text-6xl font-bold mb-6">❌ Knots & Chaos ⭕️</h2>
+          <h2 className="text-4xl md:text-6xl font-bold mb-6">Knots & Chaos</h2>
           <p className="mb-6">
             Not your usual tic-tac-toe... <b>are you in for the challenge?</b><br/><br/>
             A strategy game to have fun, waste time beautifully, and to humble your friends with sharp moves.<br/>

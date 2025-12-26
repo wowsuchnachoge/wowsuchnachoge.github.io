@@ -34,7 +34,7 @@ export default function KNC() {
           {/* Right side */}
           <div>
             <section className="mb-6">
-              <h2 className="text-4xl font-semibold mb-4">❌ Knots & Chaos ⭕️</h2>
+              <h2 className="text-4xl font-semibold mb-4">Knots & Chaos</h2>
               <p className="text-lg">
                 Welcome to Knots & Chaos, a reinvented take on the classic Xs and Os — faster, more competitive, and stylishly chaotic enough to distract you from your existential doomscrolling.<br/><br/>
 
