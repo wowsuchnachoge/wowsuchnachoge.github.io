@@ -11,6 +11,13 @@ const projects: ProjectOverviewProps[] = [
     imageUrl: "knc.png",
     linkUrl: "/projects/knc",
   },
+  {
+    title: "Pulse",
+    description: `
+      Let the people you trust page you when it's urgent, even through silent mode and Do Not Disturb. Respond so they know you're on it. Currently in internal testing.`,
+    imageUrl: "pulse.svg",
+    linkUrl: "/projects/pulse",
+  },
 ];
 
 export default function Projects() {
