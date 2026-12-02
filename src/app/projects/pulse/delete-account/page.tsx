@@ -1,5 +1,4 @@
 import Navbar from "@/components/navbar";
-import Placeholder from "@/components/placeholder";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -27,7 +26,7 @@ export default function PulseDeleteAccount() {
         </p>
         <ul className="text-lg mb-4 space-y-2">
           <li>
-            - Send a message to <Placeholder>Pulse support contact to be provided by the owner</Placeholder> with the
+            - Send a message to <a href="mailto:contact.ihm.dev@gmail.com" className="text-green-500 hover:text-green-700">contact.ihm.dev@gmail.com</a> with the
             subject “Delete my Pulse account”.
           </li>
           <li>
@@ -35,8 +34,8 @@ export default function PulseDeleteAccount() {
             may ask you to confirm the request before deleting anything.
           </li>
           <li>
-            - We will reply to confirm when your account has been deleted. <Placeholder>deletion completion time to be
-            approved by the owner</Placeholder>
+            - We will delete your account within 30 days of verifying your request and reply to confirm when it
+            has been deleted.
           </li>
         </ul>
         <p className="text-lg mb-4">

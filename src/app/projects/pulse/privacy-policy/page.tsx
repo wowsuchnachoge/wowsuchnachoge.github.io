@@ -1,5 +1,4 @@
 import Navbar from "@/components/navbar";
-import Placeholder from "@/components/placeholder";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -96,8 +95,8 @@ export default function PulsePrivacyPolicy() {
         <ul className="text-lg mb-4 space-y-2">
           <li>
             - <b>Amazon Web Services (AWS):</b> hosting, database, sign-in (Amazon Cognito) and account emails such as
-            verification and password-recovery codes. Region: <Placeholder>AWS region to be confirmed by the
-            owner</Placeholder>.
+            verification and password-recovery codes. Pulse’s data is stored in the AWS US West (N.
+            California) region, in the United States.
           </li>
           <li>
             - <b>Apple Push Notification service:</b> delivers pages to iPhones.
@@ -173,8 +172,7 @@ export default function PulsePrivacyPolicy() {
 
         <h2 className="text-2xl font-semibold mb-4">11. Contact</h2>
         <p className="text-lg mb-4">
-          For privacy questions or requests, contact: <Placeholder>Pulse support contact to be provided by the
-          owner</Placeholder>
+          For privacy questions or requests, contact: <a href="mailto:contact.ihm.dev@gmail.com" className="text-green-500 hover:text-green-700">contact.ihm.dev@gmail.com</a>
         </p>
       </section>
     </div>
