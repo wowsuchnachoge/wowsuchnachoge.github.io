@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
-  <rect width="512" height="512" fill="#111827"/>
-  <text x="256" y="256" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="120" font-weight="600" text-anchor="middle" dominant-baseline="central">Pulse</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <rect width="1024" height="1024" fill="#0B1F3A"/>
+  <path d="M512 176 L800 284 V500 C800 688 676 812 512 872 C348 812 224 688 224 500 V284 Z" fill="#FFFFFF"/>
+  <path d="M292 528 H414 L468 400 L556 664 L610 528 H732" fill="none" stroke="#F97316" stroke-width="60" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
